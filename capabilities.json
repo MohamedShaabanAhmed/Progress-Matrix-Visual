@@ -1,0 +1,123 @@
+{
+  "privileges": [],
+  "dataRoles": [
+    {
+      "displayName": "Zone / Storey",
+      "name": "category",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Discipline",
+      "name": "series",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Planned %",
+      "name": "plannedValue",
+      "kind": "Measure"
+    },
+    {
+      "displayName": "Actual %",
+      "name": "actualValue",
+      "kind": "Measure"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "for": {
+            "in": "category"
+          },
+          "dataReductionAlgorithm": {
+            "top": {
+              "count": 1000
+            }
+          }
+        },
+        "values": {
+          "group": {
+            "by": "series",
+            "select": [
+              {
+                "bind": {
+                  "to": "plannedValue"
+                }
+              },
+              {
+                "bind": {
+                  "to": "actualValue"
+                }
+              }
+            ],
+            "dataReductionAlgorithm": {
+              "top": {
+                "count": 100
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "colorSettings": {
+      "displayName": "Color Settings",
+      "properties": {
+        "goodColor": {
+          "displayName": "Good (Variance ≤ 5%)",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "warningColor": {
+          "displayName": "Warning (Variance 5-15%)",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "criticalColor": {
+          "displayName": "Critical (Variance > 15%)",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "displaySettings": {
+      "displayName": "Display Settings",
+      "properties": {
+        "showPlanned": {
+          "displayName": "Show Planned %",
+          "type": {
+            "bool": true
+          }
+        },
+        "showActual": {
+          "displayName": "Show Actual %",
+          "type": {
+            "bool": true
+          }
+        },
+        "showVariance": {
+          "displayName": "Show Variance",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+.bim-progress-matrix {
+  overflow: hidden;
+  font-family: "Segoe UI", "wf_segoe-ui_normal", helvetica, arial, sans-serif;
+}
+
+.x-axis, .y-axis {
+  font-size: 11px;
+}
+
+.x-axis path,
+.y-axis path {
+  fill: none;
+  stroke: #333;
+  shape-rendering: crispEdges;
+}
+
+.x-axis line,
+.y-axis line {
+  fill: none;
+  stroke: #ccc;
+  shape-rendering: crispEdges;
+}
+
+.progress-bar {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.progress-bar:hover {
+  opacity: 0.8;
+}
+
+.planned-line {
+  pointer-events: none;
+}
+
+.discipline-label {
+  pointer-events: none;
+  user-select: none;
+}
+
+.bar-group {
+  shape-rendering: crispEdges;
+}

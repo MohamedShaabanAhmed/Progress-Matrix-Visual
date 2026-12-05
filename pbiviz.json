@@ -1,0 +1,25 @@
+{
+    "visual": {
+        "name": "BIMProgressMatrix",
+        "displayName": "BIM Progress Matrix",
+        "guid": "BIMProgressMatrix1A2B3C4D",
+        "visualClassName": "Visual",
+        "version": "1.0.0.0",
+        "description": "AEC Project Progress Tracker - Track progress by Zone/Storey and Discipline with automatic variance color coding (Green/Yellow/Red)",
+        "supportUrl": "https://github.com/MohamedShaabanAhmed/Progress-Matrix-Visual/issues",
+        "gitHubUrl": "https://github.com/MohamedShaabanAhmed/Progress-Matrix-Visual"
+    },
+    "apiVersion": "5.11.0",
+    "author": {
+        "name": "Mo Aly",
+        "email": "80004320+MohamedShaabanAhmed@users.noreply.github.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": [],
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": []
+}
